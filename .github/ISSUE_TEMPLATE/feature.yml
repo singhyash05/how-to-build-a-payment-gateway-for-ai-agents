@@ -1,0 +1,30 @@
+name: Feature request
+description: Suggest an improvement to the payment flow, integration, or docs.
+title: "[Feature] "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What problem are you trying to solve?
+      placeholder: Explain the gap or limitation.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: What should be added or changed?
+      placeholder: Describe the proposed improvement.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Add examples, flow details, or related docs if useful.
+    validations:
+      required: false
+
