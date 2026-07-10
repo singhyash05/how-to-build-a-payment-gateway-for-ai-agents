@@ -116,6 +116,7 @@ These show the flow from the outside:
 ### Docs
 
 - `docs/payment-flows/agent-to-merchant-payment-flow.md`
+- `docs/payment-flows/chain138-atomic-x402.md`
 - `docs/x402/erc3009-and-x402.md`
 - `docs/x402/what-x402-needs-beyond-erc3009.md`
 - `docs/wallets/signer-vs-executor.md`
@@ -131,8 +132,9 @@ These explain the flow, the actor model, and the signing rules behind the code.
 Start here:
 
 1. `docs/payment-flows/agent-to-merchant-payment-flow.md`
-2. `docs/x402/erc3009-and-x402.md`
-3. `docs/x402/what-x402-needs-beyond-erc3009.md`
+2. `docs/payment-flows/chain138-atomic-x402.md`
+3. `docs/x402/erc3009-and-x402.md`
+4. `docs/x402/what-x402-needs-beyond-erc3009.md`
 
 Then move to code:
 
@@ -233,3 +235,18 @@ x402 helps with the payment flow around it.
 The payment gateway sits across both.
 
 That is what this repo is building toward.
+
+---
+
+## Chain 138 Atomic x402 variant
+
+If you want a multi-step version of the same architecture, see:
+
+- `docs/payment-flows/chain138-atomic-x402.md`
+
+That document shows how the exact same gateway shape can be extended into a
+Chain 138 buyer-origin flow where:
+
+- the buyer signs on Chain 138,
+- a separate filler or executor completes downstream settlement,
+- and the merchant fulfills only after proof is accepted.

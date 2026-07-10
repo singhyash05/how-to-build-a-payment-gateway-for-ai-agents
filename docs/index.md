@@ -7,6 +7,7 @@ This folder explains the payment flow from protocol concepts down to local integ
 ### 1. Main flow
 
 - `payment-flows/agent-to-merchant-payment-flow.md`
+- `payment-flows/chain138-atomic-x402.md`
 
 Start here if you want the full end-to-end picture.
 
